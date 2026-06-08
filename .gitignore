@@ -1,0 +1,33 @@
+# Maven
+target/
+
+# TestNG
+test-output/
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# VS Code
+.vscode/
+
+# IntelliJ
+.idea/
+
+# Logs
+*.log
+logs/
+
+# Screenshots
+screenshots/
+
+# Temporary
+*.tmp
+
+# Excel files
+*.xlsx
+
+# OS files
+Thumbs.db
+.DS_Store
